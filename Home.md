@@ -9,6 +9,11 @@ That's the credits.
 
 ---
 
+[V2ex](https://www.v2ex.com/t/345509) 一些提醒下，发现一些有用的链接：
+
+- 一个更强大的全景查看器：[mpetroff/pannellum: Pannellum is a lightweight, free, and open source panorama viewer for the web.](https://github.com/mpetroff/pannellum/) （原来也是基于 Three.js）
+- 如果全景图不是 360 x 180，可以用 [Photo Sphere XMP Metadata](https://developers.google.com/streetview/spherical-metadata) 来描述纹理贴图的方式
+
 FAQ
 
 **图片切片？**
