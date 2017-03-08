@@ -5,6 +5,11 @@ Welcome to the panorama-viewer wiki!
 - [three.js / examples #webgl_panorama_equirectangular](https://threejs.org/examples/?q=panorama#webgl_panorama_equirectangular)
 - [three.js / examples #misc_controls_deviceorientation](https://threejs.org/examples/?q=device#misc_controls_deviceorientation)
 
+还参考了许多 Stackoverflow 页面，以及 ShaderToy 程序，以及一些博客，如：
+
+- [glfx.js](http://evanw.github.io/glfx.js/demo/)
+- [Sharpening filter](https://www.shadertoy.com/view/lsX3Dn)
+
 That's the credits.
 
 ---
@@ -23,3 +28,7 @@ FAQ
 **终极目标**
 
 实现这篇论文的效果：[[1612.01256] Panoramic Structure from Motion via Geometric Relationship Detection](https://arxiv.org/abs/1612.01256)。
+
+---
+
+（GitHub 访问太慢，这里有一份笔记：[Three.js 代码片段 - 作业部落 Cmd Markdown 编辑阅读器](https://zybuluo.com/gnat-xj/note/675511)。）
