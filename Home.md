@@ -27,7 +27,9 @@ FAQ
 
 **终极目标**
 
-实现这篇论文的效果：[[1612.01256] Panoramic Structure from Motion via Geometric Relationship Detection](https://arxiv.org/abs/1612.01256)。
+~~实现这篇论文的效果：[[1612.01256] Panoramic Structure from Motion via Geometric Relationship Detection](https://arxiv.org/abs/1612.01256)。~~
+
+移植 [Efficient 3D Room Shape Recovery from a Single Panorama](http://cgcad.thss.tsinghua.edu.cn/yanghao/3droom/), 去掉 matlab 依赖.
 
 ---
 
